@@ -1,4 +1,4 @@
-Unpacked the Jetson Nano and set it up.   Installed a ~~~16GB~~~ (see below, probably need a 32GB+ card, even with NVMe) SD card and 128GB NVMe SSD.
+Unpacked the Jetson Nano and set it up.   Installed a ~~16GB~~ (see below, probably need a 32GB card, even with root on NVMe) SD card and 128GB NVMe SSD.
 
 Notes:
 * This is Jetson Orin Nano 8GB with SD card slot (P3767-0005) mounted to Jetson Orin Nano Developer Kit (P3766)
