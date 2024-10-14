@@ -1,5 +1,8 @@
 Unpacked the Jetson Nano and set it up.   Installed a 16GB SD card and 128GB NVMe SSD.
 
+Notes:
+* This is Jetson Orin Nano 8GB with SD card slot (P3767-0005) mounted to Jetson Orin Nano Developer Kit (P3766)
+
 Also set up PI global camera with C-mount lens and tripod.  Connected to "CAM0" port on Nano with "Raspberry Pi 5" camera cable (large 15-pin connector to small 22-pin connector)
 
 ![IMG_0435](https://github.com/user-attachments/assets/57dd7258-9c79-4fad-9eaa-e0c6d53cedf6)
