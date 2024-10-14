@@ -3,7 +3,9 @@ Welcome to the aquarium_jetson_nano wiki!
 
 Useful links:
 
-* Promising result with Arducam driver: https://forums.developer.nvidia.com/t/picamera3-imx708-and-j40header-config-for-pwm-servo-on-jetpack6-solution/295489
+* Promising result with Arducam driver: 
+    * https://forums.developer.nvidia.com/t/picamera3-imx708-and-j40header-config-for-pwm-servo-on-jetpack6-solution/295489
+    * https://docs.arducam.com/Nvidia-Jetson-Camera/Native-Camera/Quick-Start-Guide/#12mp-imx708-camera    
 
 Aaron's journal:
 
