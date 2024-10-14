@@ -18,5 +18,6 @@ Also set up PI global camera with C-mount lens and tripod.  Connected to "CAM0" 
 
 ![image](https://github.com/user-attachments/assets/4c1b56c3-eef0-4b39-8d18-dacddef7088d)
 
+Hm, initial install failed.  Try 32GB SD card in case it's running out of space (this shouldn't be an issue if it's installing the OS to the NVMe but you never know)....
 
 
