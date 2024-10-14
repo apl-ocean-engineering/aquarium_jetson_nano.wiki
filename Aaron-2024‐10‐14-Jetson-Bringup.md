@@ -1,0 +1,19 @@
+Unpacked the Jetson Nano and set it up.   Installed a 16GB SD card and 128GB NVMe SSD.
+
+Also set up PI global camera with C-mount lens and tripod.  Connected to "CAM0" port on Nano with "Raspberry Pi 5" camera cable (large 15-pin connector to small 22-pin connector)
+
+![IMG_0435](https://github.com/user-attachments/assets/57dd7258-9c79-4fad-9eaa-e0c6d53cedf6)
+
+# Install Jetpack
+
+* Start NVidia [SDK Manager](https://developer.nvidia.com/sdk-manager).  
+* Put jumper on pins 10-11 on Button header (J14) to put in recovery mode
+* Connect 3v3 TTL serial port to 3-4-7 on Button header (J14) to get serial console
+* Nano detected by SDK Manager
+* Install Jetpack 6.1 with NVMe as primary storage.   
+* Use "Manual" install mode since it's already in Recovery mode (via pin header)
+
+![image](https://github.com/user-attachments/assets/4c1b56c3-eef0-4b39-8d18-dacddef7088d)
+
+
+
