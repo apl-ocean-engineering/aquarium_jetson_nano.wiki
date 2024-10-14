@@ -3,8 +3,8 @@ Welcome to the aquarium_jetson_nano wiki!
 
 Useful links:
 
-* https://forums.developer.nvidia.com/t/picamera3-imx708-and-j40header-config-for-pwm-servo-on-jetpack6-solution/295489
+* Promising result with Arducam driver: https://forums.developer.nvidia.com/t/picamera3-imx708-and-j40header-config-for-pwm-servo-on-jetpack6-solution/295489
 
 Aaron's journal:
 
-* [2024‐10‐14 First contact with Nano](https://github.com/apl-ocean-engineering/aquarium_jetson_nano/wiki/Aaron-2024%E2%80%9010%E2%80%9014-Jetson-Bringup
+* [2024‐10‐14 First contact with Nano](https://github.com/apl-ocean-engineering/aquarium_jetson_nano/wiki/Aaron-2024%E2%80%9010%E2%80%9014-Jetson-Bringup)
