@@ -28,6 +28,25 @@ Complete installation over SSH ... I provide the IP address to SDK manager over 
 
 ![Screenshot from 2024-10-14 12-06-55](https://github.com/user-attachments/assets/e41e43a2-a92d-4c62-84a1-900022760288)
 
-Let it install all of the NVidia goodies.
+Let it install all of the NVidia goodies. 
+
+That seemed to work.
+
+# Arducam driver
+
+Try to follow [Arducam quickstart](https://docs.arducam.com/Nvidia-Jetson-Camera/Native-Camera/Quick-Start-Guide/#12mp-imx708-camera)
+
+Unfortunately, not available for Jetpack 6.1:
+
+```
+Cannot find the corresponding deb package, please send the following information to support@arducam.com
+Kernel version:  5.15.148-tegra-36.4.0-20240912212859
+Jetson type:  NVIDIA Jetson Orin Nano Developer Kit
+```
+
+... there is a release for L4T 36.4.0 which is ...close?
+ 
+<img width="1085" alt="image" src="https://github.com/user-attachments/assets/1d302e9e-c9f3-418d-8f7b-dfdc3e1fb6ed">
+
 
 
