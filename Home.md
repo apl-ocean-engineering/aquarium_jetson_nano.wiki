@@ -8,3 +8,11 @@ Useful links:
 Aaron's journal:
 
 * [2024‐10‐14 First contact with Nano](https://github.com/apl-ocean-engineering/aquarium_jetson_nano/wiki/Aaron-2024%E2%80%9010%E2%80%9014-Jetson-Bringup)
+
+
+
+Documentation:
+
+* [Jetson Orin Nano DevKit Carrier Board Specification](https://github.com/user-attachments/files/17368005/Jetson-Orin-Nano-DevKit-Carrier-Board-Specification_SP-11324-001_v1.2.pdf)
+
+* 
