@@ -1,4 +1,4 @@
-Unpacked the Jetson Nano and set it up.   Installed a 16GB SD card and 128GB NVMe SSD.
+Unpacked the Jetson Nano and set it up.   Installed a ~~~16GB~~~ (see below, probably need a 32GB+ card, even with NVMe) SD card and 128GB NVMe SSD.
 
 Notes:
 * This is Jetson Orin Nano 8GB with SD card slot (P3767-0005) mounted to Jetson Orin Nano Developer Kit (P3766)
@@ -18,7 +18,16 @@ Also set up PI global camera with C-mount lens and tripod.  Connected to "CAM0" 
 
 ![image](https://github.com/user-attachments/assets/4c1b56c3-eef0-4b39-8d18-dacddef7088d)
 
-Hm, initial install failed.  Try 32GB SD card in case it's running out of space (this shouldn't be an issue if it's installing the OS to the NVMe but you never know)....
+Hm, initial install failed.  Try 32GB SD card in case it's running out of space (I wouldn't think space was an issue if it's installing the OS to the NVMe but you never know)....
 
 Try a different USB-C cable.   Problems persist trying to flash from Jetpack.  May try "SD Card" method?
+
+Hm, this time it actually installs a bootable system.   Not sure if it's the USB-C cable or the larger SD card.
+
+Complete installation over SSH ... I provide the IP address to SDK manager over ethernet, I'm sure you could also use the USB-network connection.
+
+![Screenshot from 2024-10-14 12-06-55](https://github.com/user-attachments/assets/e41e43a2-a92d-4c62-84a1-900022760288)
+
+Let it install all of the NVidia goodies.
+
 
