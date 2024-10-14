@@ -20,4 +20,5 @@ Also set up PI global camera with C-mount lens and tripod.  Connected to "CAM0" 
 
 Hm, initial install failed.  Try 32GB SD card in case it's running out of space (this shouldn't be an issue if it's installing the OS to the NVMe but you never know)....
 
+Try a different USB-C cable.   Problems persist trying to flash from Jetpack.  May try "SD Card" method?
 
