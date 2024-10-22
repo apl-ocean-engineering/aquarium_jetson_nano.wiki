@@ -10,6 +10,7 @@ Useful links:
 Aaron's journal:
 
 * [2024‐10‐14 First contact with Nano](https://github.com/apl-ocean-engineering/aquarium_jetson_nano/wiki/Aaron-2024%E2%80%9010%E2%80%9014-Jetson-Bringup)
+* [2024‐10‐21 Adapting AlliedVision buildscripts](https://github.com/apl-ocean-engineering/aquarium_jetson_nano/wiki/2024%E2%80%9010%E2%80%9021-Adapting-AlliedVision-buildscripts)
 
 
 
