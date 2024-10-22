@@ -38,8 +38,8 @@ For our purposes, fork a [copy of the AVT nvidia-oot](https://github.com/amarbur
 The branches:
 
 * `l4t/l4t-r36.3-avt/main` is the R36.3 code from Allied Vision.
-* `nvidia/l4t-r36.3` is the "pristine" code from R36.3 (extracted from the Jetpack 6.0 `public_sources.tbz2`)
-* `nvidia/l4t-r36.4` is the "pristine" code from R36.4 (extracted from the Jetpack 6.1 `public_sources.tbz2`)
+* `nvidia/l4t-r36.3` is the "pristine" code from R36.3 (synced from their [git repo](https://nv-tegra.nvidia.com/r/linux-nv-oot.git) branch "l4t/l4t-r36.3")
+* `nvidia/l4t-r36.4` is the "pristine" code from R36.4 (synced from their [git repo](https://nv-tegra.nvidia.com/r/linux-nv-oot.git) branch "l4t/l4t-r36.4")
 
 Then
 
