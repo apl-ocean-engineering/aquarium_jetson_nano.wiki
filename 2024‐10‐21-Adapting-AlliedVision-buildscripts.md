@@ -16,7 +16,7 @@ For this project, we are targeting Jetpack 6.x on an Orin Nano baseboard, and as
 
 Just for familiarity, I decided to start with the [Allied Vision driver package for Jetpack 6.x](https://github.com/alliedvision/alvium-jetson-driver-release).  It turns out it's not quite as mature as the Jetpack 5.x package -- it doesn't automatically managed deployment -- but it still provided a starting point.
 
-Jetpack 6.x now uses out-of-tree (OOT) module builds.  Essentially, you can build kernel modules without having to build the full kernel.  The OOT kernel module source can be found in the Jetpack "public_sources" at `Linux_for_Tegra/sources/kernel_oot_modules_src.tbz2`.   The "stock" NVidia source includes four separate trees: `nvidia-nvgpu`, `nvidia-nvethernetrm`, `nvidia-hwpm` and `nvidia-oot`.
+Jetpack 6.x now uses out-of-tree (OOT) module builds which lets you build kernel modules without having to build the full kernel.  The OOT kernel module source can be found in the Jetpack ["public_sources"](https://developer.nvidia.com/embedded/jetson-linux-r3640) at `Linux_for_Tegra/sources/kernel_oot_modules_src.tbz2`.   The "stock" NVidia source includes four separate trees: `nvidia-nvgpu`, `nvidia-nvethernetrm`, `nvidia-hwpm` and `nvidia-oot`.
 
 The Allied Vision package is essentially a meta-repo which includes each of those four trees as a sub-module.   The `nvidia-oot` submodule then includes [AVT's custom changes](https://github.com/alliedvision/nvidia-oot) to the video modules.   I don't think the Allied copies of the other three trees are modified from Nvidia's upstream.  At the top level they also include [Allied's custom driver](https://github.com/alliedvision/alvium-csi2-driver) as a separate directory.
 
