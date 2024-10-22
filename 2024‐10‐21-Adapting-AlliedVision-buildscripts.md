@@ -47,6 +47,8 @@ Then
 
 Updated the submodule in [my repo](https://github.com/amarburg/vc-jetson-driver-release) to point to this branch in my `nvidia-oot`.
 
+I also reverted all of the other submodules to point to the upstream Git repo at Nvidia.  I didn't see the point in using Allied vision's forks of those repos.
+
 ### 1. Copy in VC source
 
 By apeing  `alvium-csi2-driver`, create a `vc-mipi-driver` directory which includes the [VC source code](https://github.com/VC-MIPI-modules/vc_mipi_nvidia/tree/master/src).
