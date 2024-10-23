@@ -20,3 +20,10 @@ In any case, these are the VC camera modules generally in stock at Mouser:
 | $160 | [IMX335](https://www.mouser.com/ProductDetail/Vision-Components/VC-MIPI-IMX335?qs=t7xnP681wgW3%2FKOoKnRjcw%3D%3D) [IMX335C](https://www.mouser.com/ProductDetail/Vision-Components/VC-MIPI-IMX335C?qs=t7xnP681wgWTNtGcOob61Q%3D%3D) | 2560 x 1964 @ 60fps | Rolling | Starvis |
 | $200 | [IMX412C](https://www.mouser.com/ProductDetail/Vision-Components/MIPI-IMX412C?qs=Znm5pLBrcALkFJPOGJOC0Q%3D%3D) | 4056 x 3040@40fps | Rolling | Starvis |
 | $190 | [IMX415C](https://www.mouser.com/ProductDetail/Vision-Components/VC-MIPI-IMX415C?qs=t7xnP681wgXy0NWbUYQoyQ%3D%3D) | 3840 x 2160 @ 60fps| Rolling | Starvis |
+
+Note we will also need a lens holder:
+
+* [M12 holder](https://www.mouser.com/ProductDetail/Vision-Components/MIPI-LHLD12?qs=Znm5pLBrcAJI2%252BzumslyRA%3D%3D)
+* [CS/C holder](https://www.mouser.com/ProductDetail/Vision-Components/MIPI-LHLDCM?qs=Znm5pLBrcAK0BV9ne6WpWQ%3D%3D)
+
+And likely some cables.
