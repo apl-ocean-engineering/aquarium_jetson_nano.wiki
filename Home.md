@@ -17,6 +17,6 @@ Aaron's journal:
 
 Documentation:
 
-* [Jetson Orin Nano DevKit Carrier Board Specification](https://github.com/user-attachments/files/17368005/Jetson-Orin-Nano-DevKit-Carrier-Board-Specification_SP-11324-001_v1.2.pdf)
-
-* 
+* [Jetson Orin Nano DevKit Carrier Board Specification](https://github.com/user-attachments/files/17368005/Jetson-Orin-Nano-DevKit-Carrier-Board-Specification_SP-11324-001_v
+1.2.pdf)
+* [P3768_A04_Concept_schematics.pdf](https://github.com/user-attachments/files/17498238/P3768_A04_Concept_schematics.pdf)
