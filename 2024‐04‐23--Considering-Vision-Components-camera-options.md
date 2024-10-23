@@ -6,8 +6,8 @@ Info from Mouser and this [VC MIPI Module datasheet](https://www.mipi-modules.co
 
 In any case, these are the VC camera modules generally in stock at Mouser:
 
-- "Starvis" are Sony's line of low-light rolling shutter cameras for e.g. CCTV
-- "Previous" is Sony's line of global shutter cameras
+- "Starvis" is Sony's line of low-light rolling shutter cameras for e.g. CCTV
+- "Pregius" is Sony's line of global shutter cameras
 
 | Price | Sensor | Res. | Shutter | Notes |
 |-------|--------|------|---------|-------|
