@@ -111,5 +111,23 @@ Hm, no change.
 
 Just for laughs, move IMX477 to CAM0 and install IMX219 in CAM1.  Use "Camera IMX219-A and IMX477-C" (`tegra234-p3767-camera-p3768-imx219-imx477.dtbo`)
 
+Well, that didn't work:
+
+```shell
+[   10.652709] imx219 10-0010: sensor_common_parse_image_props:active_l property missing
+[   10.652718] imx219 10-0010: Failed to read mode0 image props
+[   10.652723] imx219 10-0010: Could not initialize sensor properties.
+[   10.652725] imx219 10-0010: Failed to initialize imx219
+[   10.652728] imx219 10-0010: tegra camera driver registration failed
+[   10.652768] imx219: probe of 10-0010 failed with error -61
+[   10.656655] imx477 9-001a: sensor_common_parse_image_props:active_l property missing
+[   10.656661] imx477 9-001a: Failed to read mode0 image props
+[   10.656665] imx477 9-001a: Could not initialize sensor properties.
+[   10.656668] imx477 9-001a: Failed to initialize imx477
+[   10.656671] imx477 9-001a: tegra camera driver registration failed
+[   10.656711] imx477: probe of 9-001a failed with error -61
+```
+
+Try "Camera IMX477-A and IMX219-C" (`tegra234-p3767-camera-p3768-imx477-imx219.dtbo`)
 
 
