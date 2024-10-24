@@ -133,3 +133,5 @@ Try "Camera IMX477-A and IMX219-C" (`tegra234-p3767-camera-p3768-imx477-imx219.d
 Do clean install of Jetpack 6.1
 
 After reinstalling Jetpack, it did find IMX219 (dual IMX219 is in the default dtb).   Try "Camera IMX477-A and IMX219-C" again.
+
+Finds both cameras!
