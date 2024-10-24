@@ -109,5 +109,7 @@ Switch to a unit which has [R8 removed](https://developer.ridgerun.com/wiki/inde
 
 Hm, no change.
 
-Just for laughs, move IMX477 to CAM0 and install IMX219 in CAM1.
+Just for laughs, move IMX477 to CAM0 and install IMX219 in CAM1.  Use "Camera IMX219-A and IMX477-C" (`tegra234-p3767-camera-p3768-imx219-imx477.dtbo`)
+
+
 
