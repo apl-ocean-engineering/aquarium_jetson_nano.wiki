@@ -147,4 +147,14 @@ Camera Controls
     override_capture_timeout_ms 0x009a206f (int)    : min=-1 max=2147483647 step=1 default=5000 value=5000
 ```
 
+```
+$ v4l2-ctl --device /dev/video0 --list-formats-ext
+ioctl: VIDIOC_ENUM_FMT
+        Type: Video Capture
+
+        [0]: 'RG10' (10-bit Bayer RGRG/GBGB)
+                Size: Discrete 1440x1080
+                        Interval: Discrete infs (0.000 fps)
+```
+
 Works!
