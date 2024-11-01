@@ -168,3 +168,8 @@ After some adjustments to device tree ([[vc-jetson-driver-release](https://githu
 ```
 gst-launch-1.0 nvarguscamerasrc sensor-id=0  ! "video/x-raw(memory:NVMM),width=1440,height=1080,framerate=10/1" ! nvvidconv ! x264enc ! h264parse ! rtspclientsink location=rtsp://localhost:8554/test
 ```
+
+Here's a test scripts:
+
+
+
