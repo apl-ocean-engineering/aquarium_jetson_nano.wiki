@@ -163,7 +163,7 @@ I'm able to get frames through V4L2:
 v4l2-ctl -d 0 --stream-mmap --stream-count 10
 ```
 
-After some adjustments to device tree ( [vc-jetson-driver-release](https://github.com/apl-ocean-engineering/vc-jetson-driver-release) commit 999ea01](https://github.com/apl-ocean-engineering/vc-jetson-driver-release/commit/a92b25748f1028597dfc9b8cffb4fbcddc6df82f)), I get gstreamer to work.  Here's a sample:
+After some adjustments to device tree ( [vc-jetson-driver-release](https://github.com/apl-ocean-engineering/vc-jetson-driver-release) [commit 999ea01](https://github.com/apl-ocean-engineering/vc-jetson-driver-release/commit/a92b25748f1028597dfc9b8cffb4fbcddc6df82f)), I get gstreamer to work.  Here's a sample:
 
 ```
 gst-launch-1.0 nvarguscamerasrc sensor-id=0  ! "video/x-raw(memory:NVMM),width=1440,height=1080,framerate=10/1" ! nvvidconv ! x264enc ! h264parse ! rtspclientsink location=rtsp://localhost:8554/test
