@@ -2,7 +2,7 @@ Vision Components IMX296 module arrived today from Mouser.
 
 After adjusting the OVERLAY, got this:
 
-```
+```shell
 [   13.398382] vc_mipi 9-001a: vc_mod_setup(): Unable to get module I2C client for address 0x10
 [   13.398392] vc_mipi 9-001a: vc_probe(): Error in vc_core_init!
 [   13.398705] vc_mipi 10-001a: vc_probe(): Probing UNIVERSAL VC MIPI Driver (v0.18.1)
@@ -61,7 +61,7 @@ After adjusting the OVERLAY, got this:
 
 And
 
-```
+```shell
 $ v4l2-ctl --all -d 0
 
 Driver Info:
@@ -147,7 +147,7 @@ Camera Controls
     override_capture_timeout_ms 0x009a206f (int)    : min=-1 max=2147483647 step=1 default=5000 value=5000
 ```
 
-```
+```shell
 $ v4l2-ctl --device /dev/video0 --list-formats-ext
 ioctl: VIDIOC_ENUM_FMT
         Type: Video Capture
@@ -157,4 +157,44 @@ ioctl: VIDIOC_ENUM_FMT
                         Interval: Discrete infs (0.000 fps)
 ```
 
-Works!
+I'm able to get frames through V4L2:
+
+```shell
+v4l2-ctl -d 0 --stream-mmap --stream-count 10
+```
+
+GStreamer does not work, here's the output from `nvargus.service`:
+
+```shell
+$ sudo journalctl -u nvargus.service
+...
+Oct 31 12:55:32 ubuntu nvargus-daemon[824]: === gst-launch-1.0[2687]: CameraProvider initialized (0xffff8139e410)=== gst-launch-1.0[2687]: CameraP>
+Oct 31 12:55:32 ubuntu nvargus-daemon[824]: OFParserListModules: module list: /proc/device-tree/tegra-camera-platform/modules/module1
+Oct 31 12:55:32 ubuntu nvargus-daemon[824]: NvPclHwGetModuleList: WARNING: Could not map module to ISP config string
+Oct 31 12:55:32 ubuntu nvargus-daemon[824]: NvPclHwGetModuleList: No module data found
+Oct 31 12:55:32 ubuntu nvargus-daemon[824]: NvPclHwGetModuleList: WARNING: Could not map module to ISP config string
+Oct 31 12:55:32 ubuntu nvargus-daemon[824]: NvPclHwGetModuleList: No module data found
+Oct 31 12:55:32 ubuntu nvargus-daemon[824]: OFParserGetVirtualDevice: NVIDIA Camera virtual enumerator not found in proc device-tree
+Oct 31 12:55:32 ubuntu nvargus-daemon[824]: ---- imager: No override file found. ----
+Oct 31 12:55:32 ubuntu nvargus-daemon[824]: SCF: Error BadParameter:  (propagating from src/services/capture/CaptureServiceDeviceSensor.cpp, funct>
+Oct 31 12:55:32 ubuntu nvargus-daemon[824]: SCF: Error BadParameter:  (propagating from src/services/capture/CaptureServiceDeviceSensor.cpp, funct>
+Oct 31 12:55:32 ubuntu nvargus-daemon[824]: SCF: Error BadParameter:  (propagating from src/services/capture/CaptureService.cpp, function addSourc>
+Oct 31 12:55:32 ubuntu nvargus-daemon[824]: SCF: Error BadParameter:  (propagating from src/api/CameraDriver.cpp, function addSourceByIndex(), lin>
+Oct 31 12:55:32 ubuntu nvargus-daemon[824]: SCF: Error BadParameter:  (propagating from src/api/CameraDriver.cpp, function getSource(), line 554)
+Oct 31 12:55:32 ubuntu nvargus-daemon[824]: ---- imager: No override file found. ----
+Oct 31 12:55:32 ubuntu nvargus-daemon[824]: (NvCamV4l2) Error ModuleNotPresent: V4L2Device not available (in /dvs/git/dirty/git-master_linux/camer>
+Oct 31 12:55:32 ubuntu nvargus-daemon[824]: (NvCamV4l2) Error ModuleNotPresent:  (propagating from /dvs/git/dirty/git-master_linux/camera/utils/nv>
+Oct 31 12:55:32 ubuntu nvargus-daemon[824]: (NvOdmDevice) Error ModuleNotPresent:  (propagating from dvs/git/dirty/git-master_linux/camera-partner>
+Oct 31 12:55:32 ubuntu nvargus-daemon[824]: NvPclDriverInitializeData: Unable to initialize driver v4l2_sensor
+Oct 31 12:55:32 ubuntu nvargus-daemon[824]: NvPclInitializeDrivers: error: Failed to init camera sub module v4l2_sensor
+Oct 31 12:55:32 ubuntu nvargus-daemon[824]: NvPclStartPlatformDrivers: Failed to start module drivers
+Oct 31 12:55:32 ubuntu nvargus-daemon[824]: NvPclDriver_V4L2_Focuser_Stub_Close: Invalid NULL input pPclDriver
+Oct 31 12:55:32 ubuntu nvargus-daemon[824]: NvPclStateControllerOpen: Failed ImagerGUID 0. (error 0xA000E)
+Oct 31 12:55:32 ubuntu nvargus-daemon[824]: NvPclOpen: PCL Open Failed. Error: 0xf
+Oct 31 12:55:32 ubuntu nvargus-daemon[824]: SCF: Error BadParameter: Sensor could not be opened. (in src/services/capture/CaptureServiceDeviceSens>
+Oct 31 12:55:32 ubuntu nvargus-daemon[824]: SCF: Error BadParameter:  (propagating from src/services/capture/CaptureService.cpp, function addSourc>
+Oct 31 12:55:32 ubuntu nvargus-daemon[824]: SCF: Error BadParameter:  (propagating from src/api/CameraDriver.cpp, function addSourceByIndex(), lin>
+Oct 31 12:55:32 ubuntu nvargus-daemon[824]: SCF: Error BadParameter:  (propagating from src/api/CameraDriver.cpp, function getSource(), line 554)
+```
+
+Which says "your device tree isn't right" to me.
