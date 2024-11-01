@@ -198,3 +198,42 @@ Oct 31 12:55:32 ubuntu nvargus-daemon[824]: SCF: Error BadParameter:  (propagati
 ```
 
 Which says "your device tree isn't right" to me.
+
+To debug nvargus, run it on the command line:
+
+```shell
+$ sudo systemctl stop nvargus-daemon.service
+$ export enableCamPclLogs=5
+$ export enableCamScfLogs=5
+$ sudo nvargus-daemon
+=== NVIDIA Libargus Camera Service (0.99.33)=== Listening for connections...=== gst-launch-1.0[4752]: Connection established (FFFFAC82B840)OFParserListModules: module list: /proc/device-tree/tegra-camera-platform/modules/module0
+OFParserListModules: module list: /proc/device-tree/tegra-camera-platform/modules/module1
+NvPclHwGetModuleList: WARNING: Could not map module to ISP config string
+NvPclHwGetModuleList: No module data found
+NvPclHwGetModuleList: WARNING: Could not map module to ISP config string
+NvPclHwGetModuleList: No module data found
+OFParserGetVirtualDevice: NVIDIA Camera virtual enumerator not found in proc device-tree
+---- imager: No override file found. ----
+SCF: Error BadParameter:  (propagating from src/services/capture/CaptureServiceDeviceSensor.cpp, function open(), line 205)
+SCF: Error BadParameter:  (propagating from src/services/capture/CaptureServiceDeviceSensor.cpp, function getSourceFromGuid(), line 722)
+SCF: Error BadParameter:  (propagating from src/services/capture/CaptureService.cpp, function addSourceByGuid(), line 455)
+SCF: Error BadParameter:  (propagating from src/api/CameraDriver.cpp, function addSourceByIndex(), line 382)
+SCF: Error BadParameter:  (propagating from src/api/CameraDriver.cpp, function getSource(), line 554)
+---- imager: No override file found. ----
+(NvCamV4l2) Error ModuleNotPresent: V4L2Device not available (in /dvs/git/dirty/git-master_linux/camera/utils/nvcamv4l2/v4l2_device.cpp, function findDevice(), line 256)
+(NvCamV4l2) Error ModuleNotPresent:  (propagating from /dvs/git/dirty/git-master_linux/camera/utils/nvcamv4l2/v4l2_device.cpp, function initialize(), line 60)
+(NvOdmDevice) Error ModuleNotPresent:  (propagating from dvs/git/dirty/git-master_linux/camera-partner/imager/src/devices/V4L2SensorViCsi.cpp, function initialize(), line 111)
+NvPclDriverInitializeData: Unable to initialize driver v4l2_sensor
+NvPclInitializeDrivers: error: Failed to init camera sub module v4l2_sensor
+NvPclStartPlatformDrivers: Failed to start module drivers
+NvPclDriver_V4L2_Focuser_Stub_Close: Invalid NULL input pPclDriver
+NvPclStateControllerOpen: Failed ImagerGUID 0. (error 0xA000E)
+NvPclOpen: PCL Open Failed. Error: 0xf
+SCF: Error BadParameter: Sensor could not be opened. (in src/services/capture/CaptureServiceDeviceSensor.cpp, function getSourceFromGuid(), line 725)
+SCF: Error BadParameter:  (propagating from src/services/capture/CaptureService.cpp, function addSourceByGuid(), line 455)
+SCF: Error BadParameter:  (propagating from src/api/CameraDriver.cpp, function addSourceByIndex(), line 382)
+SCF: Error BadParameter:  (propagating from src/api/CameraDriver.cpp, function getSource(), line 554)
+```
+
+
+```
