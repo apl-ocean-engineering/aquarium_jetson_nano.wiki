@@ -172,4 +172,21 @@ gst-launch-1.0 nvarguscamerasrc sensor-id=0  ! "video/x-raw(memory:NVMM),width=1
 Here's a test scripts:
 
 
+```
+#!/usr/bin/sh
+#
+# Assumes a mediamtx instance is running on localhost:
+#
+#   docker run --rm -it --network=host bluenviron/mediamtx:latest
+#
+# Can be played on the desktop with:
+#
+#   ffplay -rtsp_transport udp rtsp://<ip address of nano>:8554/test
+
+gst-launch-1.0 nvarguscamerasrc sensor-id=0  ! "video/x-raw(memory:NVMM),width=1440,height=1080,framerate=30/1" ! \
+            nvvidconv ! 'video/x-raw' ! queue ! \
+            x264enc speed-preset=veryfast tune=zerolatency ! \
+            h264parse ! \
+            rtspclientsink location=rtsp://localhost:8554/test
+```
 
